@@ -11,7 +11,7 @@ TEXT_COLOR = "white"
 COLOR_CORRECT = "#6aaa64"  # !
 COLOR_PRESENT = "#c9b458"  # *
 COLOR_ABSENT = "#787c7e"   # ^
-
+#test
 class WordleGUI:
     def __init__(self, root):
         self.root = root
